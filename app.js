@@ -8,14 +8,14 @@ app.use(express.json());
 
 // Home route
 app.get("/", (req, res) => {
-  res.send("Hello! My Express Server is Running.");
+  res.send("Express app is running.");
 });
 
 // Users API
 app.get("/users", (req, res) => {
   res.json([
-    { id: 1, name: "Abebe" },
-    { id: 2, name: "Kebede" },
+    { id: 100, name: "Almaz" },
+    { id: 200, name: "John" },
   ]);
 });
 
